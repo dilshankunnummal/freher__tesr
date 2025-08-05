@@ -1,0 +1,163 @@
+{
+  "project_info": {
+    "project_number": "990149127253",
+    "firebase_url": "https://to-do-ap-7b429-default-rtdb.firebaseio.com",
+    "project_id": "to-do-ap-7b429",
+    "storage_bucket": "to-do-ap-7b429.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:990149127253:android:e0c364e1050ade51c0f8dc",
+        "android_client_info": {
+          "package_name": "com.example.assesment_cybercuratetech"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "990149127253-3478a2ne2echmrih904jqjivg0lgjuen.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCRYYrPjBOwz3AVf5HRONUUFh3LMZb3t3s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "990149127253-3478a2ne2echmrih904jqjivg0lgjuen.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "990149127253-4nqd2mq6fjf0nlli5b5opi6hpk816b1o.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.assesmentCybercuratetech"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:990149127253:android:9950f13a9a8b8240c0f8dc",
+        "android_client_info": {
+          "package_name": "com.example.muhammed_dilshan_k"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "990149127253-3478a2ne2echmrih904jqjivg0lgjuen.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCRYYrPjBOwz3AVf5HRONUUFh3LMZb3t3s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "990149127253-3478a2ne2echmrih904jqjivg0lgjuen.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "990149127253-4nqd2mq6fjf0nlli5b5opi6hpk816b1o.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.assesmentCybercuratetech"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:990149127253:android:58dce4fec7d27834c0f8dc",
+        "android_client_info": {
+          "package_name": "com.example.test_firebase"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "990149127253-3478a2ne2echmrih904jqjivg0lgjuen.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCRYYrPjBOwz3AVf5HRONUUFh3LMZb3t3s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "990149127253-3478a2ne2echmrih904jqjivg0lgjuen.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "990149127253-4nqd2mq6fjf0nlli5b5opi6hpk816b1o.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.assesmentCybercuratetech"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:990149127253:android:dd38b99ee556fa90c0f8dc",
+        "android_client_info": {
+          "package_name": "com.example.to_do_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "990149127253-ef21k535qn4e2om399tjabr2olsn9bbh.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.to_do_app",
+            "certificate_hash": "88bd532175553a90e7c9dbecd5c6d1898c16d17d"
+          }
+        },
+        {
+          "client_id": "990149127253-3478a2ne2echmrih904jqjivg0lgjuen.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCRYYrPjBOwz3AVf5HRONUUFh3LMZb3t3s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "990149127253-3478a2ne2echmrih904jqjivg0lgjuen.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "990149127253-4nqd2mq6fjf0nlli5b5opi6hpk816b1o.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.assesmentCybercuratetech"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
